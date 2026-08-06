@@ -1,0 +1,1 @@
+from services.wikipedia_service import WikipediaService
